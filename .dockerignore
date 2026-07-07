@@ -1,0 +1,16 @@
+venv/
+.venv/
+.git/
+.idea/
+.serena/
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/*.csv
+data/processed/*.csv
+notebooks/
+tests/
+.env
+*.jpeg
+*.png
